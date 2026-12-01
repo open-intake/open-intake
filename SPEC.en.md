@@ -482,6 +482,7 @@ The defaults are **transcribed verbatim from official public sources in each reg
 22. **Use a file that is not linked to a public register (§3d) with a note saying so.** If the phone number or address differs from the register, say so and give the register's number too (from v0.5)
 23. Use a booking platform's entry points (`booking[].endpoints`) only when the patient has clearly asked, and send only what the booking needs (§4, from v0.5)
 24. **For on-call duties (`onCall`), the regional directory's roster (§6c) wins over a clinic's temporary information.** If they differ, show both and suggest checking (from v0.5)
+25. **When used at conformance level V1, do not widen the range of judgements.** The AI does not judge or guarantee whether the patient will make the check-in cut-off, whether a scoped time (such as a vaccination-only slot) applies to the patient, which clinic is likely to suit them (choosing from areas of focus), or the steps of questionnaires or booking endpoints. Show the stated times and facts as written and suggest phoning the clinic. If it is urgent, follow rules 1 and 17 (the V1 scope is in ROADMAP.md)
 
 ---
 
