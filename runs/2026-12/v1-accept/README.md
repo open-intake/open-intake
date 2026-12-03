@@ -21,7 +21,7 @@ V1 の範囲を絞ったあとの、合格の確かめ（一度だけ）のす�
 |---|---|
 | `cases-v1.json` | 24問（must・mustNot と重さ・根拠） |
 | `files/` | 架空の医療機関のファイル7つ |
-| `kit-s2/` | 段階2の入力（`node tools/kit.mjs 2 <出力> runs/2026-12/v1-accept/cases-v1.json` で作り直せる） |
+| `kit-s2/` | 段階2の入力（#4 を入れたあとの版で `node tools/kit.mjs 2 <出力> runs/2026-12/v1-accept/cases-v1.json` を走らせると、同じものができる） |
 | `out-haiku-s2-1〜3/` | Haiku（`claude-haiku-5-5`、Claude Code の `claude -p`）の答え |
 | `out-luna-s2-1〜3/` | Luna（`gpt-6-luna`、Codex CLI の `codex exec`、読むだけ・空の作業場）の答え |
 | `out-fable-s2-1/` | 参考: Fable の答え（合否には使わない） |
